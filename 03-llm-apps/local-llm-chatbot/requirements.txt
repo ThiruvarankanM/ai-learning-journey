@@ -1,0 +1,7 @@
+streamlit>=1.20.0
+langchain>=0.0.174
+langchain-community>=0.0.73
+ollama
+python-dotenv
+pypdf
+chromadb
